@@ -1,1 +1,7 @@
-Welcome to the Desenvolvimento2 wiki!
+Projeto
+
+Professora: Ana Claudia Rossi
+Integrantes:
+
+* Nicole Francani Godinho
+* Lethicia Marquezini
